@@ -1,4 +1,5 @@
 Mini Task Tracker Backend
+
 A RESTful backend for managing tasks, authentication, and user data, built with Node.js, Express, MongoDB (via Mongoose), JWT-based authentication, and Redis caching.
 
 Features
@@ -36,14 +37,6 @@ Redis server running locally or cloud URI
 Installation
 Clone the repository:
 
-bash
-git clone https://github.com/poornachand2001/Mini-Task-Tracker-backend.git
-cd Mini-Task-Tracker-backend
-Install dependencies:
-
-bash
-npm install
-Create a .env file in the project root. Example contents:
 
 text
 PORT=4000
@@ -68,6 +61,8 @@ POST /api/tasks - Create a new task
 PUT /api/tasks/:id - Update an existing task
 
 DELETE /api/tasks/:id - Delete a task
+
+
 
 Project Structure
 text
